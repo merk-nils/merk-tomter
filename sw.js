@@ -1,6 +1,6 @@
 // Service worker for appen «MERK Tomter»: henter alltid nyeste utgave når det er nett,
 // og bruker lagret utgave bare uten nett. Kartbakgrunnen krever nett.
-const LAGER = 'merk-tomter-v1';
+const LAGER = 'merk-tomter-v2';
 const SKALL = [
   './', './index.html', './manifest.webmanifest', './robots.txt',
   './ikon/ikon-192.png', './ikon/ikon-512.png', './ikon/apple-touch-icon.png', './ikon/favicon-32.png',
